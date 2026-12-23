@@ -11,7 +11,7 @@ Keep the app working. Find out who it is.
 
 ## Play
 
-**Play here:** `PASTE-YOUR-RENDER-LINK-HERE`
+**Play here:**  https://night-release.vercel.app/
 
 It runs in the browser on a computer or a phone. There is nothing to install.
 
